@@ -1,74 +1,34 @@
-<div align="center">
-
 # Dean Wilshaw
 
-### Solo Web Developer | Design Systems Web
+Web developer in Cheshire, trading as Design Systems Web. I build fast, phone first websites and lead capture tools with React and TypeScript.
 
-*Building fast websites and lead tools for trades and local businesses across Stoke-on-Trent and Cheshire*
+I moved into development after 25 years in warehousing and logistics, including ten at AAH Pharmaceuticals.
 
-[![Website](https://img.shields.io/badge/Website-designsystemsweb.co.uk-c0392b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://designsystemsweb.co.uk)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dean-wilshaw)
+## Projects
 
-</div>
+**[Design Systems Web](https://designsystemsweb.co.uk)**
 
----
+My own business site, with interactive phone previews and a website health check tool.
 
-## About Me
+React 19, TypeScript, Vite, Tailwind, React Router, Vercel serverless functions, Resend
 
-I spent 25 years in warehousing and logistics, including a decade at AAH Pharmaceuticals. I bring that same operational discipline to web development: turn up, communicate clearly, deliver on time.
+**[Norden Carpets & Flooring](https://nordencarpets.co.uk)**
 
-I run **Design Systems Web**, building bespoke websites, conversion-focused interfaces and custom lead capture tools for trades.
+Lead generation site for a flooring business in Rochdale. It has a quote form with spam protection, WhatsApp and call buttons, and a gallery of 72 job photos.
 
----
+React 19, TypeScript, Vite, Tailwind, Cloudflare Pages, Turnstile, Resend
 
-## Featured Work
+## Skills
 
-| Project | What it is | Stack | Link |
-|---|---|---|---|
-| **Design Systems Web** | My own business site. Single page, conversational layout with live lead tool demos running inside a phone mockup and a quote pipeline with reference numbering | React, Vite, TypeScript, Tailwind, Resend, Vercel | [Live site](https://designsystemsweb.co.uk) |
-| **Norden Carpets & Flooring** | Website for a carpet and flooring business in Rochdale | TypeScript, Cloudflare | [Live site](https://nordencarpets.co.uk) |
+- **Front end:** React, TypeScript, Tailwind, Vite
+- **Back end and data:** serverless functions, Supabase, SQL
+- **Also working with:** Next.js, Stripe
+- **Hosting and tools:** Vercel, Cloudflare, Git, GitHub
 
----
+## How I work
 
-## Core Tech Stack
+I plan each change before building it, work on branches with pull requests, and test on a phone sized screen first. I build with AI coding tools, Claude Code and Antigravity, and I make the final call on everything that ships.
 
-**Frontend**
+## Contact
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-
-**Backend and Data**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-**Integrations and Hosting**
-
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
-![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white)
-![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Google Search Console](https://img.shields.io/badge/Search_Console-458CF5?style=flat-square&logo=googlesearchconsole&logoColor=white)
-
----
-
-## What I Build
-
-- **Fast, mobile first websites** with React, Vite and Next.js, tuned for strong Core Web Vitals
-- **Lead capture tools** for trades: tap to call, WhatsApp quote flows, emergency callout intake and quick quote forms
-- **Local SEO**: LocalBusiness structured data, review schema and service area pages
-- **Automated workflows**: SMS, WhatsApp and transactional email notifications, plus custom scheduling for service businesses
-- **Accessible builds** designed to WCAG 2.1 AA standards, with clean cookie consent
-
----
-
-## Work With Me
-
-Trade or local business in Stoke-on-Trent or Cheshire needing a website that brings in enquiries? Visit **[designsystemsweb.co.uk](https://designsystemsweb.co.uk)** or email **[dean.wilshaw.web@gmail.com](https://mail.google.com/mail/?view=cm&to=dean.wilshaw.web@gmail.com)**
+[dean.wilshaw.web@gmail.com](mailto:dean.wilshaw.web@gmail.com) | [LinkedIn](https://www.linkedin.com/in/dean-wilshaw)
